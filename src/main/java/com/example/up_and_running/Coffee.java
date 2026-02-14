@@ -1,8 +1,13 @@
 package com.example.up_and_running;
 
+import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+
 import java.util.UUID;
 
+@Entity
 public class Coffee {
+    @Id
     private String id;
     private String name;
 
@@ -23,6 +28,10 @@ public class Coffee {
 
     public String getName() {
         return this.name;
+    }
+
+    public void setId(String id) {
+        this.id = id;
     }
 
     public void setName(String name) {
